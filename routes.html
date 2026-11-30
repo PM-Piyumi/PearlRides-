@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Popular Routes - PearlRides</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header class="main-header">
+        <div class="container">
+            <div class="logo">
+                <h1>Pearl<span>Rides</span></h1>
+            </div>
+            <nav class="navbar">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="modes.html">Modes</a></li>
+                    <li><a href="routes.html" class="active">Routes</a></li> <!-- Active Page -->
+                    <li><a href="calculator.html">Fare Calculator</a></li>
+                    <li><a href="tips.html">Tips</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container">
+        <h2 class="page-title">Popular Tourist Routes</h2>
+        <p class="intro-text">Popular routes among tourists, the time taken and the approximate cost are shown below..</p>
+
+        <!-- 1. Route Table (Travel Routes Table) -->
+        <div class="table-responsive">
+            <table class="route-table">
+                <thead>
+                    <tr>
+                        <th>From (Start)</th>
+                        <th>To (Destination)</th>
+                        <th>Best Mode (Best Mode)</th>
+                        <th>Time (Time)</th>
+                        <th>Cost (Cost - LKR)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Colombo Fort</td>
+                        <td>Kandy</td>
+                        <td>🚆 Intercity Train</td>
+                        <td>3 - 3.5 Hours</td>
+                        <td>500 - 2,000 (Reserved)</td>
+                    </tr>
+                    <tr>
+                        <td>Colombo</td>
+                        <td>Galle / Mirissa</td>
+                        <td>🚌 Highway Bus</td>
+                        <td>1.5 Hours</td>
+                        <td>1,200 - 1,500</td>
+                    </tr>
+                    <tr>
+                        <td>Kandy</td>
+                        <td>Ella</td>
+                        <td>🚆 Scenic Blue Train</td>
+                        <td>6 - 7 Hours</td>
+                        <td>400 (3rd Class) - 3,000+</td>
+                    </tr>
+                    <tr>
+                        <td>Airport (BIA)</td>
+                        <td>Colombo City</td>
+                        <td>🚖 Taxi (Uber/PickMe)</td>
+                        <td>45 Mins</td>
+                        <td>8,000 - 10,000</td>
+                    </tr>
+                    <tr>
+                        <td>Ella</td>
+                        <td>Arugam Bay</td>
+                        <td>🚖 Taxi / Tuk-Tuk</td>
+                        <td>3 Hours</td>
+                        <td>12,000 - 15,000</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- 2. Comparison Table -->
+        <!--This compares the advantages and disadvantages of buses, trains, and taxis. -->
+        <h2 class="page-title" style="margin-top: 50px;">Compare Transport Options</h2>
+        <div class="table-responsive">
+            <table class="route-table">
+                <thead>
+                    <tr style="background-color: #444;"> 
+                        <th>Type (Type)</th>
+                        <th>Cost (Cost)</th>
+                        <th>Best For (Best For)</th>
+                        <th>Pros & Cons (Pros & Cons)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Bus 🚌</strong></td>
+                        <td>Very Low ($)</td>
+                        <td>Budget Travel</td>
+                        <td>✅ Very Cheap, Frequent<br>❌ Crowded, No A/C (mostly)</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Train 🚆</strong></td>
+                        <td>Low ($$)</td>
+                        <td>Scenic Views</td>
+                        <td>✅ Best Views, Relaxing<br>❌ Delays, Need advance booking</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Tuk-Tuk 🛺</strong></td>
+                        <td>Medium ($$)</td>
+                        <td>Short Trips</td>
+                        <td>✅ Fun, Flexible<br>❌ No A/C, Negotiation needed</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Taxi / Apps 🚖</strong></td>
+                        <td>High ($$$)</td>
+                        <td>Comfort & Safety</td>
+                        <td>✅ A/C, Private, Safe<br>❌ Expensive</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+
+        <!-- Direct Links to Official Time Tables -->
+        <h2 class="page-title" style="margin-top: 50px;">Official Time Tables & Resources</h2>
+        <p class="intro-text">Use the official websites below to accurately check bus and train schedules.</p>
+
+        <div class="features-grid"> <!--using the same grid style we created earlier. -->
+            
+            <!-- Highway Bus Time Table -->
+            <div class="feature-box" style="border-top: 4px solid #ff6f00;">
+                <div class="icon">🛣️</div>
+                <h3>Highway Bus Schedule</h3>
+                <p>Highway bus schedules (Makumbura / Kadawatha).</p>
+                <br>
+
+                <!-- This link goes directly to the Transport Commission's Highway page -->
+                <a href="https://drive.google.com/drive/folders/1CU2zYTLomUcnElUnOoB0kdMtQjYK0oVH?usp=share_link" target="_blank" class="btn-calculate" style="display:inline-block; width:auto; padding: 10px 20px;">View Time Table</a>
+            </div>
+
+            <!-- Train Schedule -->
+            <div class="feature-box" style="border-top: 4px solid #00897b;">
+                <div class="icon">🚆</div>
+                <h3>Train Schedule</h3>
+                <p>Check train schedules and book seats.</p>
+                <br>
+                <a href="https://eservices.railway.gov.lk/schedule/searchTrain.action?lang=en" target="_blank" class="btn-calculate" style="display:inline-block; width:auto; padding: 10px 20px;">Check Trains</a>
+            </div>
+
+            <!-- Normal Bus Schedule -->
+            <div class="feature-box" style="border-top: 4px solid #d32f2f;">
+                <div class="icon">🚌</div>
+                <h3>Normal Bus Routes</h3>
+                <p>Normal bus fares and route details (NTC).</p>
+                <br>
+                <a href="https://drive.google.com/drive/folders/1IXszV0llAjHNvumrKR99U0yzGQ7_Rd2x?usp=share_link" target="_blank" class="btn-calculate" style="display:inline-block; width:auto; padding: 10px 20px;">Visit NTC Site</a>
+            </div>
+
+        </div>
+
+
+
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 PearlRides - Tourist Transport Guide.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

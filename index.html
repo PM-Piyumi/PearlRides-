@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Sri Lanka - PearlRides Guide</title>
+    <!-- link css file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+    <!--Header Section -->
+    <header class="main-header">
+        <div class="container">
+            <div class="logo">
+                <h1>Pearl<span>Rides</span></h1>
+            </div>
+            <nav class="navbar">
+                <ul>
+               
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="modes.html">Modes</a></li>
+                    <li><a href="routes.html">Routes</a></li>
+                    <li><a href="calculator.html">Fare Calculator</a></li>
+                    <li><a href="tips.html">Tips</a></li>
+                    <li><a href="contact.html">Contact</a></li> 
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+
+    <!-- Hero Section (Video Background) -->
+    <section class="hero">
+        <!-- The video is here -->
+        <!-- autoplay: play automatically, muted: no sound (otherwise browser may block), loop: repeat continuously -->
+        <video autoplay muted loop playsinline class="back-video">
+            <source src="images/hero-video.mp4" type="video/mp4">
+        </video>
+
+        <!-- Overlay with a dark tint over the video -->
+        <div class="overlay"></div>
+
+        <div class="hero-content">
+            <!-- Greeting message -->
+            <h3 id="greetingMessage" style="color: #ff6f00; font-weight: 600;">Ayubowan!</h3>
+            
+            <h2>Experience Sri Lanka Like a Local</h2>
+            <p>Discover the best spots in Sri Lanka. Travel cheaper, faster, and easier.</p>
+            <div class="hero-buttons">
+                <a href="modes.html" class="btn-primary">View Transport Modes</a>
+                <a href="calculator.html" class="btn-secondary">Check Rates</a>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- About Section  -->
+    <section class="container about-section">
+        <h2 class="section-title">Why Use Public Transport?</h2>
+        <div class="features-grid">
+            <div class="feature-box">
+                <div class="icon">💰</div>
+                <h3>Save Money</h3>
+                <p>Traveling by bus and train is much cheaper than private taxis (from $0.15).</p>
+            </div>
+            <div class="feature-box">
+                <div class="icon">🌳</div>
+                <h3>Scenic Views</h3>
+                <p>Experience world-famous sights like the Ella train journey.</p>
+            </div>
+            <div class="feature-box">
+                <div class="icon">🤝</div>
+                <h3>Local Culture</h3>
+                <p>Engage with friendly locals for an authentic experience in Sri Lanka.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 PearlRides - Tourist Transport Guide.</p>
+    </footer>
+
+    <!-- Link the JavaScript file-->
+    <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fare Calculator - PearlRides</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header class="main-header">
+        <div class="container">
+            <div class="logo">
+                <h1>Pearl<span>Rides</span></h1>
+            </div>
+            <nav class="navbar">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="modes.html">Modes</a></li>
+                    <li><a href="routes.html">Routes</a></li>
+                    <li><a href="calculator.html" class="active">Fare Calculator</a></li> <!-- Activated Page -->
+                    <li><a href="tips.html">Tips</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+
+    <!-- Main Content -->
+    <main class="container">
+        
+        <div class="calculator-container">
+            <h2 class="page-title">Trip Cost Estimator</h2>
+            <p style="text-align: center; color: #666;">Calculate the estimated cost of your trip based on the distance.</p>
+
+            <!-- Calculator section -->
+            <div class="calc-box">
+                
+                <!-- 1. input distance -->
+                <div class="form-group">
+                    <label for="kmInput">Distance (KM):</label>
+                    <input type="number" id="kmInput" placeholder="Enter kilometers (e.g. 15)" min="1">
+                </div>
+
+                <!-- 2. select vehicle type -->
+                <div class="form-group">
+                    <label for="vehicleType">Vehicle Type:</label>
+                    <select id="vehicleType">
+                        <option value="tuktuk">🛺 Tuk-Tuk (Cheap & Fun)</option>
+                        <option value="nano">🚖 Nano / Mini Cab (A/C)</option>
+                        <option value="car">🚗 Sedan Car (Comfort)</option>
+                        <option value="van">🚐 KDH Van (For Groups)</option>
+                        <option value="bus">🚌 Intercity Bus (Budget)</option>
+                    </select>
+                </div>
+
+
+                <!-- 3. Calculate button -->
+                <!-- Clicking here runs calculateFare() in script.js -->
+                <button onclick="calculateFare()" class="btn-calculate">Calculate Price</button>
+
+                <!-- 4. Result display area (initially hidden) -->
+                <div id="resultArea" class="result-box" style="display: none;">
+                    <h3>Estimated Cost:</h3>
+                    <p id="totalPrice">LKR 0.00</p>
+                    <small>* This is an estimate only. (Prices may vary based on traffic/demand)</small>
+                </div>
+
+            </div>
+        </div>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 PearlRides - Tourist Transport Guide.</p>
+    </footer>
+
+    <!-- Script file link -->
+    <script src="script.js"></script>
+
+</body>
+</html>
